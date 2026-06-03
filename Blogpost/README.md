@@ -1,36 +1,36 @@
-# React + Vite
+# 📝 BlogNest
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BlogNest is a modern blogging platform built using React.js that allows users to create, read, update, and manage blog posts. The application uses Firebase for authentication. 
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- User Authentication (Firebase Authentication)
+- Create, Read, Update, and Delete (CRUD) Blog Posts
+- Responsive User Interface
+- Protected Routes
+- User Profile Management
+- Database Integration with MongoDB
+- Fast and Modern Frontend using React.js
+- Real-time Authentication State Management
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+- React.js
+- React Router DOM
+- CSS3
+- Axios
 
-video - vecteezy_dual-tone-multiple-wiggling-glowing-lines-modern-design-loop_60747024.mp4
+### Backend
+- Node.js
+- Express.js
 
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
+### Database
+- MongoDB
 
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
-apiKey: "AIzaSyA_ldAVFokMfHKiz5yDLdf5VQ64pYkl6Wk",
-authDomain: "blognest-bb5b7.firebaseapp.com",
-projectId: "blognest-bb5b7",
-storageBucket: "blognest-bb5b7.firebasestorage.app",
-messagingSenderId: "669946379587",
-appId: "1:669946379587:web:e55deda4438e4c61a943f6",
-measurementId: "G-MWMPC0QGV0"
-};
+### Authentication
+- Firebase Authentication
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
+<img width="1883" height="993" alt="Screenshot 2026-04-05 105046" src="https://github.com/user-attachments/assets/4686b9ad-49b4-4515-9157-b96086f58ac1" />
+<img width="1850" height="985" alt="Screenshot 2026-04-05 105318" src="https://github.com/user-attachments/assets/2b665fc1-78bc-46a7-8d90-79d352a39fec" />
+
